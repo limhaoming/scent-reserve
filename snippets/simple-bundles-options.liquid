@@ -1,0 +1,56 @@
+<div id="{{ div_id }}">
+  {% for variant_option in variant.metafields.simple_bundles.variant_options.value %}
+    {% assign option_name_param = variant_option.optionName | downcase | replace: " ", "-" | strip %}
+    <label for="{{ option_name_param }}">{{ variant_option.optionName }}</label>
+    <select id="{{ option_name_param }}" name="properties[{{ variant_option.optionName }}]" required>
+      {% assign option_values = variant_option.optionValues | split: "," %}
+      {% assign option_inventories = variant_option.optionInventories | split: "," %}
+      {% for option_value in option_values %}
+        {% assign value = option_value | strip %}
+        {% if option_inventories[forloop.index0] %}
+          {% assign option_inventory = option_inventories[forloop.index0] | plus: 0 %}
+          <option value="{{ value }}" data-inventory="{{ option_inventory }}" {% if option_inventory < 1 %}disabled{% endif %}>{{ value }}</option>
+        {%  else  %}
+          <option value="{{ value }}">{{ value }}</option>
+        {% endif  %}
+      {% endfor %}
+    </select>
+  {% endfor %}
+</div>
+
+<script>
+  (function() {
+    // function to update the hidden input value
+    function updateHiddenInputValue() {
+        var selects = document.querySelectorAll('#{{ div_id }} select');
+        var values = [];
+        
+        selects.forEach(function(select) {
+            var selectedOption = select.options[select.selectedIndex];
+            if (selectedOption) {
+                values.push(selectedOption.value);
+            }
+        });
+        
+        if (values.length === 0) {
+          return;
+        }
+        var hiddenInputValue = values.join(' <> ');
+        var hiddenInput = document.querySelector('#{{ div_id }} input[name="properties[_bundle_selection]"]');
+        if (!hiddenInput) {
+            hiddenInput = document.createElement('input');
+            hiddenInput.type = 'hidden';
+            hiddenInput.name = 'properties[_bundle_selection]';
+            document.getElementById('{{ div_id }}').appendChild(hiddenInput);
+        }
+        hiddenInput.value = hiddenInputValue;
+    }
+    // call the function initially to update the hidden input value
+    window.addEventListener('pageshow', updateHiddenInputValue);
+    // listen for changes on each select element and update the hidden input value
+    var selects = document.querySelectorAll('#{{ div_id }} select');
+    selects.forEach(function(select) {
+        select.addEventListener('change', updateHiddenInputValue);
+    });
+  })();
+</script>

@@ -1,0 +1,330 @@
+<div class="build-your-bundle">
+  <div class="bundle-sticky-part">
+    <h2 class="head-bb-num">{{ section.settings.head }}</h2>
+    <div class="bundler__size__selector">
+      <button class="choose-bundle-btn active" data-num="2">2</button>
+      <button class="choose-bundle-btn" data-num="3">3</button>
+      <button class="choose-bundle-btn" data-num="4">4</button>
+      <button class="choose-bundle-btn" data-num="6">6</button>
+      <button class="choose-bundle-btn" data-num="8">8</button>
+    </div>
+    <div class="price-showin">
+      <s class="compare-prices-bund">£26.00</s>
+      <span class="original-price-bund">£24.00</span>
+    </div>
+  </div>
+  {% render 'your-bundle' %}
+  <div class="collection-drop-here">
+    <div class="choose-prod">
+      <span>{{ section.settings.heads }}</span>
+    </div>
+    {% assign collection = collections[section.settings.coll] %}
+    <div class="product-controls-col">
+      {% for product in collection.products %}
+        <div class="product-coll">
+        <div class="active-qty"></div>
+          {% render 'product-details', product:product %}
+          <img class="product-bundle-img" src="{{ product.featured_image | img_url:'master' }}">
+          <div class="button-add" data-qty="" data-id="{{ product.selected_or_first_available_variant.id }}">
+            <button class="add-btn">Add</button>
+            <div class="quantity-bundle">
+              <div class="field-input">
+                <button type="button" id="subss" class="subss">-</button>
+                <input type="number" id="input-ns" value="0" min="0" max="30">
+                <button type="button" id="addss" class="addss">+</button>
+              </div>
+            </div>
+     <div class="details-open">View Details</div>
+          </div>
+          <p class="title-product">{{ product.title | remove:'test' }}</p>
+        {% if product.has_only_default_variant %}
+          <div class="product-price-bund">
+            <s class="compare-product-bund">{{ product.compare_at_price | money }}</s>
+            <span class="original-product-bund">{{ product.selected_or_first_available_variant | money }}</span>
+          </div>
+          {% else %}
+            <div class="product-price-bund">
+            {% for variant in product.variants %}
+            <div class="product-variants active-prices" data-id="{{ variant.id }}" compare="{{ variant.compare_at_price | money | remove:'.00' | remove:'£' }}" price="{{ variant.price | money | remove:'.00' | remove:'£' }}" data-title="{{ variant.metafields.custom.bundle_size_buy }}">
+            <s class="compare-product-bund">{% if variant.compare_at_price != blank %}{{ variant.compare_at_price | money }}{% else %}£12.99{% endif %}</s>
+            <span class="original-product-bund">{{ variant.price | money }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="selected-sticky-postion">
+  <div class="colored-bg-stic">
+    <div class="blank-sticky-add">
+    <svg class="mr-2 valign-bottom" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 50.07 50.07"><path id="box-heart" d="M49.315,44.8,43.905,33.977A3.576,3.576,0,0,0,40.707,32H9.363a3.576,3.576,0,0,0-3.2,1.977L.755,44.8A7.152,7.152,0,0,0,0,47.994v30.5A3.576,3.576,0,0,0,3.576,82.07H46.493a3.576,3.576,0,0,0,3.576-3.576v-30.5A7.152,7.152,0,0,0,49.315,44.8ZM25.929,33.788H40.707a1.778,1.778,0,0,1,1.6.988l5.409,10.818a5.336,5.336,0,0,1,.257.711H25.929ZM2.354,45.6,7.764,34.777a1.778,1.778,0,0,1,1.6-.988H24.141V46.306H2.1A5.3,5.3,0,0,1,2.354,45.6Zm45.927,32.9a1.79,1.79,0,0,1-1.788,1.788H3.576a1.79,1.79,0,0,1-1.788-1.788v-30.4H48.282ZM23.624,73.452a2.243,2.243,0,0,0,3.15,0l8.12-7.981a6.5,6.5,0,0,0,1.917-4.921,6.412,6.412,0,0,0-2.4-4.7h0a6.866,6.866,0,0,0-9.018.592l-.192.192-.2-.2a6.851,6.851,0,0,0-9.014-.585,6.515,6.515,0,0,0-2.406,4.736,6.442,6.442,0,0,0,1.928,4.893ZM17.117,57.227A4.673,4.673,0,0,1,20.082,56.2a5.247,5.247,0,0,1,3.66,1.5L25.2,59.155l1.449-1.449a5.059,5.059,0,0,1,6.636-.477,4.653,4.653,0,0,1,1.743,3.407A4.7,4.7,0,0,1,33.641,64.2L25.524,72.17a.465.465,0,0,1-.65,0L16.758,64.2a4.655,4.655,0,0,1,.36-6.969Z" transform="translate(0 -32)" fill="#f6334e"></path></svg>
+  <div class="blnk-tct">No products have been added to the bundle yet</div>
+    </div> 
+      <div class="active-sticky-add">
+    <div class="button-with-itme">
+    <div class="flex-items">
+    <svg class="mr-2 valign-bottom" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 50.07 50.07"><path id="box-heart" d="M49.315,44.8,43.905,33.977A3.576,3.576,0,0,0,40.707,32H9.363a3.576,3.576,0,0,0-3.2,1.977L.755,44.8A7.152,7.152,0,0,0,0,47.994v30.5A3.576,3.576,0,0,0,3.576,82.07H46.493a3.576,3.576,0,0,0,3.576-3.576v-30.5A7.152,7.152,0,0,0,49.315,44.8ZM25.929,33.788H40.707a1.778,1.778,0,0,1,1.6.988l5.409,10.818a5.336,5.336,0,0,1,.257.711H25.929ZM2.354,45.6,7.764,34.777a1.778,1.778,0,0,1,1.6-.988H24.141V46.306H2.1A5.3,5.3,0,0,1,2.354,45.6Zm45.927,32.9a1.79,1.79,0,0,1-1.788,1.788H3.576a1.79,1.79,0,0,1-1.788-1.788v-30.4H48.282ZM23.624,73.452a2.243,2.243,0,0,0,3.15,0l8.12-7.981a6.5,6.5,0,0,0,1.917-4.921,6.412,6.412,0,0,0-2.4-4.7h0a6.866,6.866,0,0,0-9.018.592l-.192.192-.2-.2a6.851,6.851,0,0,0-9.014-.585,6.515,6.515,0,0,0-2.406,4.736,6.442,6.442,0,0,0,1.928,4.893ZM17.117,57.227A4.673,4.673,0,0,1,20.082,56.2a5.247,5.247,0,0,1,3.66,1.5L25.2,59.155l1.449-1.449a5.059,5.059,0,0,1,6.636-.477,4.653,4.653,0,0,1,1.743,3.407A4.7,4.7,0,0,1,33.641,64.2L25.524,72.17a.465.465,0,0,1-.65,0L16.758,64.2a4.655,4.655,0,0,1,.36-6.969Z" transform="translate(0 -32)" fill="#f6334e"></path></svg>
+     <div>
+    <div id="statusText"></div>
+    <div class="view-details-added" style="text-decoration: underline;">View Details</div>
+    </div>
+    </div>
+      <div class="one-more-choose">Please select one more option</div>
+      <div class="right-btn-div">
+      <div class="flex-with-btn">
+      <div class="price-and-btn">
+      <span class="Bundle-price">Bundle price</span>
+      <span class="spanish-div">
+      <s class="compare-sticky">£39.00</s> 
+      <span class="original-sticky">£35.00</span>
+      </span>
+      </div>
+      <button class="button-add-to-crt">add bundle to cart</button>
+      </div>
+      </div>
+    </div>
+   </div> 
+   </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "build-your-bundle",
+  "settings": [
+  {
+    "type":"text",
+    "id":"head",
+    "label":"Choose Heading"
+  },
+  {
+    "type":"text",
+    "id":"heads",
+    "label":"Choose Product Heading"
+  },
+  {
+    "type":"collection",
+    "id":"coll",
+    "label":"Choose Collection"
+  }
+  ],
+"presets":[
+{
+  "name":"build-your-bundle"
+}
+]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+         
+        $(document).on("click",".addss",function() { 
+          if ($(this).prev().val() < 30) {
+          $(this).prev().val(+$(this).prev().val() + 1);
+        }
+          compareqty();
+          var adds = $(this).parents('.button-add').find('input#input-ns').val();
+          $(this).parents('.button-add').attr('data-qty',adds)
+          $(this).parents('.product-coll').find('.active-qty').html(adds);
+          var ids =  $(this).parents('.product-coll').find('.product-variants.active-prices').attr('data-id');
+          $(this).parents('.button-add').attr('data-id',ids);
+          });
+
+      $(document).on("click",".subss",function() { 
+          var thiss = $(this);
+          if (thiss.parents('.quantity-bundle').find('input').val() == 1 ) {
+          thiss.parents('.button-add').removeClass('active-btn');
+          $(this).parents('.quantity-bundle').find('input').val(0);
+           $(this).parents('.product-coll').removeClass('active-product');
+           $(this).parents('.product-coll').find('.active-qty').hide();
+           }
+          if ($(this).next().val() > 1) {
+          if ($(this).next().val() > 1) $(this).next().val(+$(this).next().val() - 1);
+          }
+          compareqty();
+          var adds = $(this).parents('.button-add').find('input#input-ns').val();
+          $(this).parents('.button-add').attr('data-qty',adds);
+          $(this).parents('.product-coll').find('.active-qty').html(adds);
+        });
+
+  
+          $(document).on("click","button.add-btn",function() { 
+            $(this).parent('.button-add').addClass('active-btn');
+            $(this).parents('.product-coll').addClass('active-product');
+            $(this).parents('.product-coll').find('.active-qty').show();
+            $(this).parents('.product-coll').find('.active-qty').html('1');
+            $(this).parent('.button-add').find('.quantity-bundle input').val(1);
+            compareqty();
+            var ids =  $(this).parents('.product-coll').find('.product-variants.active-prices').attr('data-id');
+            $(this).parent('.button-add').attr('data-id',ids);
+            var adds = $(this).parents('.button-add').find('input#input-ns').val();
+            $(this).parents('.button-add').attr('data-qty',adds)
+        })
+
+       $(document).on('click','button.choose-bundle-btn',function() { 
+            var slectednum = $(this).text();
+            $(this).addClass('active').siblings().removeClass('active');
+            setTimeout(function() {
+            $('.product-variants.active-prices').each(function(){
+            var idss = $(this).attr('data-id');
+            $(this).parents('.product-coll').find('.button-add').attr('data-id',idss)
+            });
+            }, 1000);
+            var numer = $(this).attr('data-num');
+            $('.product-variants').each(function(){
+            var titl = $(this).attr('data-title');
+            if(titl==numer){
+            var price = $(this).attr('price');
+            var compare = $(this).attr('compare');
+            var comp_to = numer*compare;
+            var multi = numer*price;
+            $('.bundle-sticky-part span.original-price-bund').html('£'+multi.toFixed(2));
+            $('.bundle-sticky-part s.compare-prices-bund').html('£'+comp_to.toFixed(2));
+            $(this).addClass('active-prices');  
+            }
+            else{
+            $(this).removeClass('active-prices');
+            }
+            });
+           var adds = 0;
+          $('.active-product .quantity-bundle .field-input input').each(function(index){
+           adds += parseInt($(this).val()); 
+          });
+             let selectedProducts = $('.button-add.active-btn input#input-ns')              
+                if(slectednum <= adds){
+                    console.log("1si if")
+                    for(let i=0; i<slectednum; i++){
+                        $(selectedProducts[i]).val(1);
+                        $(selectedProducts[i]).parents('.product-coll').find('.active-qty').html(1);
+                        if(slectednum > selectedProducts.length){
+                            console.log("2nd if")
+                            let restIndex = i - selectedProducts.length
+                            console.log("i = ",i,"length = ",selectedProducts.length,"  ",restIndex)
+                            if(restIndex >= 0){
+                                console.log($(selectedProducts[restIndex]).val())
+                                $(selectedProducts[restIndex]).parents('.product-coll').find('.active-qty').html(parseInt($(selectedProducts[restIndex]).val()) + 1);
+                                $(selectedProducts[restIndex]).val(parseInt($(selectedProducts[restIndex]).val()) + 1)
+                                
+                            }
+                            
+                        }
+                    }
+                    if (slectednum < selectedProducts.length) {
+                        for(let i=0; i<selectedProducts.length; i++){
+                            if(i < slectednum){
+                                $(selectedProducts[i]).val(1);
+                                $(selectedProducts[i]).parents('.product-coll').find('.active-qty').html(1);
+                            }else{
+                                console.log($(this))
+                               $(selectedProducts[i]).val(0)
+                               $(selectedProducts[i]).parents('.product-coll').removeClass('active-product');
+                               $(selectedProducts[i]).parents('.product-coll').find('.button-add').removeClass('active-btn pointer-events');
+                               $(selectedProducts[i]).parents('.product-coll').find('.active-qty').hide();
+                            }
+                        }
+                    }
+                }
+         compareqty();
+      });
+
+      function compareqty(){
+          var thisss = $(this);
+          var slectednum = $('.build-your-bundle').find('button.choose-bundle-btn.active').attr('data-num');
+          var adds = 0;
+            $('.active-product .quantity-bundle .field-input input').each(function(index){
+            adds += parseInt($(this).val()); 
+        }); 
+        if(adds == slectednum){
+            console.log('matched');
+            var compares = $('.bundle-sticky-part s.compare-prices-bund').html();
+            var originals = $('.bundle-sticky-part span.original-price-bund').html();
+            $('.compare-sticky').html(compares);
+            $('.original-sticky').html(originals);
+            $('.button-add').addClass('pointer-events');
+            $('.control-details .add-button button').addClass('pointer-mutes');
+            $('button#addsspop').addClass('pointer-mutes');
+            $('.right-btn-div').show();
+            $('.one-more-choose').hide();
+            $('.view-details-added').show();
+        }
+        else{
+            $('.button-add').removeClass('pointer-events');
+            $('.control-details .add-button button').removeClass('pointer-mutes');
+            $('button#addsspop').removeClass('pointer-mutes');
+            $('.right-btn-div').hide();
+            $('.one-more-choose').show();
+            $('.view-details-added').hide();
+        }
+        
+      if(adds == 0){
+            $('.blank-sticky-add').show();
+            $('.active-sticky-add').hide();  
+      }
+      else{
+           updateStatusText(adds+" item(s) in bundle");
+      }
+      }
+
+        function updateStatusText(text) {
+        $("#statusText").text(text);
+        $('.blank-sticky-add').hide();
+        $('.active-sticky-add').show();
+        }
+
+
+      $('button.button-add-to-crt').click(function(){
+          var slectednum = $('.build-your-bundle').find('button.choose-bundle-btn.active').attr('data-num');
+          var arr = [];
+          $('.button-add.active-btn').each(function(){
+          var qty = $(this).attr('data-qty');
+          var id = $(this).attr('data-id')
+          arr.push({id:id,quantity:qty,properties: {'In your Bundle of': slectednum}})
+          });
+          $(this).html('Adding');
+          $(this).css('opacity','0.5');
+          console.log(arr); 
+          $.ajax({
+          type: 'POST',
+          url: '/cart/add.js',
+          data:{items:arr},
+          dataType: 'json', 
+          success: function () { 
+          console.log('success');
+          window.location ="/cart";
+      } 
+      });
+      })
+
+  
+
+   $('.details-open').click(function () {
+    compareqty();
+    $(this).parents('.product-coll').find('.product-details').fadeIn(300);
+    $('#overlayss').fadeIn(300);
+    $('.main-image-product').slick('refresh');
+    $('.thumbnails-image').slick('refresh');
+    });
+  
+    $('.close-btn').click(function () {
+    $('.product-details').fadeOut(300);
+    $('#overlayss').fadeOut(300);
+    });
+
+    $('.add-button button').click(function(){
+    if ($(this).parents(".product-coll").hasClass("active-product")) {
+    $(this).parents('.product-coll').find('.addss').click();
+    }else{
+    $(this).parents('.product-coll').find('button.add-btn').click();
+    }
+    $('span.close-btn').click();
+    var ids =  $(this).parents('.product-coll').find('.product-variants.active-prices').attr('data-id');
+    $(this).parents('.button-add').attr('data-id',ids);
+    })
+
+
+  
+{% endjavascript %}

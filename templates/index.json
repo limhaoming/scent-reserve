@@ -1,0 +1,224 @@
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Inspired fragrances from your favourite brands",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Fragrances that last all day at prices you'll love",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP MEN",
+            "button_link_1": "shopify:\/\/collections\/him",
+            "button_style_secondary_1": false,
+            "button_label_2": "SHOP WOMEN",
+            "button_link_2": "shopify:\/\/collections\/her",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "button"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/IMG_2299_1.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "adapt_height_first_image": false,
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "rich_text": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Looking for fragrances that last the day?<\/p>",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Scent Reserve we've got all your favourite fragrances for a fraction of the price.<\/p><p>All of our fragrances are Parfum strength, meaning they're the strongest they can be and last the whole day.<\/p><p><\/p><p><strong>You're also covered by our 100% Money Back Guarantee - We're not happy until you are!<\/strong><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "ee1f7e65-4c95-4d31-abfa-325a318f814b": {
+      "type": "multicolumn",
+      "blocks": {
+        "template--15729574805698__ee1f7e65-4c95-4d31-abfa-325a318f814b-166549928061cb5829-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/image0.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "2a911a02-620e-4582-a30c-f673bd3b7d60": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/WhatsApp_Image_2022-10-04_at_3.16.39_PM.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--15729574805698__ee1f7e65-4c95-4d31-abfa-325a318f814b-166549928061cb5829-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/unnamed_3.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15729574805698__ee1f7e65-4c95-4d31-abfa-325a318f814b-166549928061cb5829-0",
+        "2a911a02-620e-4582-a30c-f673bd3b7d60",
+        "template--15729574805698__ee1f7e65-4c95-4d31-abfa-325a318f814b-166549928061cb5829-2"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "OUR MOST POPULAR",
+        "heading_size": "h2",
+        "description": "<p>\"These are the best dupes ever once applied last for hours shall be purchasing more\" Bev F.<\/p>",
+        "show_description": false,
+        "description_style": "subtitle",
+        "collection": "most-popular",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    },
+    "16651557971e3a9759": {
+      "type": "apps",
+      "blocks": {
+        "6fe47aa6-e2eb-46b9-af76-fc680b36ec52": {
+          "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "6fe47aa6-e2eb-46b9-af76-fc680b36ec52"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "166050097197107501": {
+      "type": "newsletter",
+      "blocks": {
+        "1660500971fc3d8f09-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the Reserve",
+            "heading_size": "h1"
+          }
+        },
+        "1660500971fc3d8f09-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get VIP access to new launches and exclusive Scent Reserve Member discounts!<\/p>"
+          }
+        },
+        "1660500971fc3d8f09-2": {
+          "type": "email_form",
+          "settings": {
+          }
+        }
+      },
+      "block_order": [
+        "1660500971fc3d8f09-0",
+        "1660500971fc3d8f09-1",
+        "1660500971fc3d8f09-2"
+      ],
+      "settings": {
+        "color_scheme": "accent-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "rich_text",
+    "ee1f7e65-4c95-4d31-abfa-325a318f814b",
+    "featured_collection",
+    "16651557971e3a9759",
+    "166050097197107501"
+  ]
+}

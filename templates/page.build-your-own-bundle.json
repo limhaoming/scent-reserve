@@ -1,0 +1,33 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "613e229b-8a22-4290-bc14-9734388274f8": {
+      "type": "bundle-banner",
+      "settings": {
+        "head": "build your own bundle",
+        "bnner-sub": "<p>Body care is always more fun when you include a plus one! Whether you're coming back for your tried-and-true or here to try something completely new, we've got a Sundae for your every day.<br\/><br\/>Create your own bundle and save up to 20%.<\/p>",
+        "image": "shopify:\/\/shop_images\/IMG_2299_1.jpg"
+      }
+    },
+    "f3032236-1808-459b-9b74-f8e5c141f16a": {
+      "type": "build-your-bundle",
+      "settings": {
+        "head": "choose your bundle size",
+        "heads": "choose your products",
+        "coll": "bundle-products"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "613e229b-8a22-4290-bc14-9734388274f8",
+    "f3032236-1808-459b-9b74-f8e5c141f16a"
+  ]
+}

@@ -1,0 +1,42 @@
+<div class="build-your-own-bundle">
+  <div class="text-banrr">
+    <h2>{{ section.settings.head }}</h2>
+    <div class="banner-subhead">{{ section.settings.bnner-sub }}</div>
+  </div>
+  <div class="image-bnner-bottm">
+    <img src="{{ section.settings.image | img_url:'master' }}" >
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Bundle Page Banner",
+    "settings": [
+    {
+      "type":"text",
+      "id":"head",
+      "label":"Choose Heading"
+    },
+    {
+      "type":"richtext",
+      "id":"bnner-sub",
+      "label":"Choose Subheading"
+    },
+    {
+      "type":"image_picker",
+      "id":"image",
+      "label":"Choose Banner Image"
+    }
+    ],
+  "presets":[
+  {
+    "name":"Bundle Page Banner"
+  }
+  ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

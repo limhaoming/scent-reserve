@@ -1,0 +1,86 @@
+<div class="product-details">
+  <span class="close-btn">
+    <svg class="svg-icon" style="width: 1.5em; height: 1.5em;vertical-align: middle;fill: currentColor;overflow: hidden;" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M810.65984 170.65984q18.3296 0 30.49472 12.16512t12.16512 30.49472q0 18.00192-12.32896 30.33088l-268.67712 268.32896 268.67712 268.32896q12.32896 12.32896 12.32896 30.33088 0 18.3296-12.16512 30.49472t-30.49472 12.16512q-18.00192 0-30.33088-12.32896l-268.32896-268.67712-268.32896 268.67712q-12.32896 12.32896-30.33088 12.32896-18.3296 0-30.49472-12.16512t-12.16512-30.49472q0-18.00192 12.32896-30.33088l268.67712-268.32896-268.67712-268.32896q-12.32896-12.32896-12.32896-30.33088 0-18.3296 12.16512-30.49472t30.49472-12.16512q18.00192 0 30.33088 12.32896l268.32896 268.67712 268.32896-268.67712q12.32896-12.32896 30.33088-12.32896z"  /></svg>
+  </span>
+  <div class="control-details">
+    <div class="left-side-images">
+      <div class="main-image-product">
+        {% for media in product.media %}
+          <div class="media-main">
+          <img src="{{ media | img_url:'450x' }}" >
+          </div>
+        {% endfor %}
+      </div>
+      <div class="thumbnails-image">
+          {% for media in product.media %}
+          <div class="media-main">
+          <img src="{{ media | img_url:'100x' }}" >
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="right-side-details">
+      <p class="pop-product-tiel">{{ product.title }}</p>
+      <div class="add-button">
+        <button>ADD</button>
+      </div>
+      <div class="description-details">
+      {{ product.description }}
+      </div>
+      <div class="list-style-drop">
+      <div class="dropdown-options">
+      <div class="dropdown-icons-details">Good to know
+      <div class="plus-minus">
+        <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 512 512" viewBox="0 0 512 512" id="plus"><path fill="#231f20" d="M468.3,212.7H305.2v-169c0-24.2-19.6-43.8-43.8-43.8c-24.2,0-43.8,19.6-43.8,43.8v169h-174C19.6,212.7,0,232.3,0,256.5c0,24.2,19.6,43.8,43.8,43.8h174v168c0,24.2,19.6,43.8,43.8,43.8c24.2,0,43.8-19.6,43.8-43.8v-168h163.1c24.2,0,43.8-19.6,43.8-43.8C512,232.3,492.5,212.7,468.3,212.7z"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16.933 16.933" id="minus"><path d="M14.989 7.673H1.97c-1.1-.043-1.1 1.63 0 1.587h12.996c1.08.042 1.101-1.587.022-1.587z"></path></svg>
+       </div>
+      </div>
+      <div class="paragraph-drop">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+      </div>
+      </div>
+      <div class="dropdown-options">
+        <div class="dropdown-icons-details">Fragrance notes
+        <div class="plus-minus">
+        <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 512 512" viewBox="0 0 512 512" id="plus"><path fill="#231f20" d="M468.3,212.7H305.2v-169c0-24.2-19.6-43.8-43.8-43.8c-24.2,0-43.8,19.6-43.8,43.8v169h-174C19.6,212.7,0,232.3,0,256.5c0,24.2,19.6,43.8,43.8,43.8h174v168c0,24.2,19.6,43.8,43.8,43.8c24.2,0,43.8-19.6,43.8-43.8v-168h163.1c24.2,0,43.8-19.6,43.8-43.8C512,232.3,492.5,212.7,468.3,212.7z"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16.933 16.933" id="minus"><path d="M14.989 7.673H1.97c-1.1-.043-1.1 1.63 0 1.587h12.996c1.08.042 1.101-1.587.022-1.587z"></path></svg>
+       </div>
+        </div>
+      <div class="paragraph-drop">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.  
+      </div>
+      </div>
+      <div class="dropdown-options">
+        <div class="dropdown-icons-details">What's Inside
+        <div class="plus-minus">
+        <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 512 512" viewBox="0 0 512 512" id="plus"><path fill="#231f20" d="M468.3,212.7H305.2v-169c0-24.2-19.6-43.8-43.8-43.8c-24.2,0-43.8,19.6-43.8,43.8v169h-174C19.6,212.7,0,232.3,0,256.5c0,24.2,19.6,43.8,43.8,43.8h174v168c0,24.2,19.6,43.8,43.8,43.8c24.2,0,43.8-19.6,43.8-43.8v-168h163.1c24.2,0,43.8-19.6,43.8-43.8C512,232.3,492.5,212.7,468.3,212.7z"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16.933 16.933" id="minus"><path d="M14.989 7.673H1.97c-1.1-.043-1.1 1.63 0 1.587h12.996c1.08.042 1.101-1.587.022-1.587z"></path></svg>
+       </div>
+        </div>
+      <div class="paragraph-drop">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+      </div>
+      </div>
+      <div class="dropdown-options">
+        <div class="dropdown-icons-details">Similar Singles
+       <div class="plus-minus">
+        <svg xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 512 512" viewBox="0 0 512 512" id="plus"><path fill="#231f20" d="M468.3,212.7H305.2v-169c0-24.2-19.6-43.8-43.8-43.8c-24.2,0-43.8,19.6-43.8,43.8v169h-174C19.6,212.7,0,232.3,0,256.5c0,24.2,19.6,43.8,43.8,43.8h174v168c0,24.2,19.6,43.8,43.8,43.8c24.2,0,43.8-19.6,43.8-43.8v-168h163.1c24.2,0,43.8-19.6,43.8-43.8C512,232.3,492.5,212.7,468.3,212.7z"></path></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16.933 16.933" id="minus"><path d="M14.989 7.673H1.97c-1.1-.043-1.1 1.63 0 1.587h12.996c1.08.042 1.101-1.587.022-1.587z"></path></svg>
+       </div>
+        </div>
+      <div class="paragraph-drop">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+      </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
