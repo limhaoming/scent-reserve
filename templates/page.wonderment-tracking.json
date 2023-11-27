@@ -2,16 +2,6 @@
   "sections": {
     "main": {
       "type": "apps",
-      "blocks": {
-        "wonderment": {
-          "type": "shopify:\/\/apps\/wonderment\/blocks\/wonderBlock\/89d63369-6ee7-4097-ac41-8229c6f90001",
-          "settings": {
-          }
-        }
-      },
-      "block_order": [
-        "wonderment"
-      ],
       "settings": {
       }
     },

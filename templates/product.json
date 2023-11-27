@@ -8,13 +8,18 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "1cb0750d-88f8-41fc-9b29-3efb0ea002b5": {
+          "type": "rating",
+          "settings": {
+          }
+        },
         "title": {
           "type": "title",
           "settings": {
           }
         },
         "fcecafb5-ea9b-42db-882d-b28f4dc51766": {
-          "type": "shopify:\/\/apps\/loox-product-reviews-photos\/blocks\/loox-rating\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-rating\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "settings": {
             "contentSize": 16,
             "pattern": "",
@@ -90,6 +95,20 @@
           "settings": {
           }
         },
+        "ffb3aa6e-19c1-49de-8014-b362763bab4f": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/download_2.png",
+            "text": "<p>Free shipping from £29<\/p>"
+          }
+        },
+        "07371c72-4358-4c0c-bb7a-0f5f0d11319c": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/download_3.png",
+            "text": "<p>Pay after 30days <a href=\"#\" title=\"#\">Learn More<\/a><\/p>"
+          }
+        },
         "1b857140-4465-4bea-9677-90f5322deb7d": {
           "type": "collapsible_tab",
           "settings": {
@@ -134,6 +153,7 @@
         }
       },
       "block_order": [
+        "1cb0750d-88f8-41fc-9b29-3efb0ea002b5",
         "title",
         "fcecafb5-ea9b-42db-882d-b28f4dc51766",
         "caption",
@@ -146,6 +166,8 @@
         "86b6fc00-c9f6-40c9-9fc9-a0262e362958",
         "881c7d57-a243-483b-8ee1-22b588c5c3bf",
         "description",
+        "ffb3aa6e-19c1-49de-8014-b362763bab4f",
+        "07371c72-4358-4c0c-bb7a-0f5f0d11319c",
         "1b857140-4465-4bea-9677-90f5322deb7d",
         "4101e58c-27b6-47ef-8b85-730499cc5fe3",
         "collapsible-row-1",
@@ -167,7 +189,7 @@
       "type": "apps",
       "blocks": {
         "8bc6d7ed-ac38-4c67-9786-44712df06e63": {
-          "type": "shopify:\/\/apps\/loox-product-reviews-photos\/blocks\/loox-dynamic-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-dynamic-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "settings": {
             "only_photos": false,
             "aggregated": false,

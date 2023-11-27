@@ -13,11 +13,6 @@
           "settings": {
           }
         },
-        "3d46306d-d30e-465e-9a79-2338a5599203": {
-          "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-          }
-        },
         "caption": {
           "type": "text",
           "settings": {
@@ -56,11 +51,6 @@
             "theme": "light",
             "topPadding": "0",
             "bottomPadding": "0"
-          }
-        },
-        "bf51e407-79be-46b2-bce2-357c082326db": {
-          "type": "shopify:\/\/apps\/iconsify-trust-badges-icons\/blocks\/trust_badge\/b6405c9c-aea4-4844-a1a3-9b98adb8541b",
-          "settings": {
           }
         },
         "description": {
@@ -122,14 +112,12 @@
       },
       "block_order": [
         "title",
-        "3d46306d-d30e-465e-9a79-2338a5599203",
         "caption",
         "price",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
         "593e2916-7281-4f97-9ff3-870c35014a57",
-        "bf51e407-79be-46b2-bce2-357c082326db",
         "description",
         "9c515372-c414-47c9-a3c6-2ed1a8759508",
         "33633aec-7904-4b6b-a80c-5f5c15e0b419",
@@ -151,16 +139,6 @@
     },
     "16754975714b1d9e7f": {
       "type": "apps",
-      "blocks": {
-        "82132ecd-00ea-4271-b9bb-52621855692f": {
-          "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-          }
-        }
-      },
-      "block_order": [
-        "82132ecd-00ea-4271-b9bb-52621855692f"
-      ],
       "settings": {
         "include_margins": true
       }

@@ -298,6 +298,7 @@ fieldset.product-form__input .form__label {
 .product__info-container .product-form,
 .product__info-container .product__description {
   margin: 2.5rem 0;
+  font-size: 14px;
 }
 
 .product__text {
@@ -368,7 +369,7 @@ a.product__text {
   }
 
   .product__info-container .price--on-sale .price-item--regular {
-    font-size: 1.6rem;
+    font-size: 1.3rem;
   }
 
   .product__info-container > *:first-child {
@@ -1182,4 +1183,56 @@ a.product__text {
   width: 1.2rem;
   margin-left: 1.2rem;
   flex-shrink: 0;
+}
+.usp-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+}
+.usp-wrap p {
+  margin: 0;
+}
+.usp-icon-wrap {
+  display: flex;
+}
+.usp-wrap img {
+  height: 40px;
+}
+.usp-wrap a {
+  color: rgba(var(--color-foreground),.75) ;
+}
+
+.shopify-app-block .loox-rating {
+  display: none;
+}
+
+.product__info-wrapper .price-rating-wrap {
+  display: flex;
+  gap: 10px;
+  position: relative;
+  align-items: center;
+}
+
+.product__info-wrapper .price-rating-wrap .price__container {
+  margin-bottom: 0;
+}
+.product__info-wrapper .price-rating-wrap .badge  {
+  width: max-content;
+  position: absolute;
+  right: 0;
+  top: -5px;
+  transform: translateY(-100%);
+}
+.product__info-wrapper .loox-rating .loox-icon {
+  width: 12px;
+}
+.product__info-wrapper .price--large {
+  font-size: 1.3rem;
+}
+.product__info-wrapper .loox-rating-label {
+  font-size: 1.3rem;
+}
+.product__info-wrapper .loox-rating {
+  display: flex;
 }

@@ -14,7 +14,7 @@
           }
         },
         "7c44d347-e9e3-483f-947b-8cb51f65c2cd": {
-          "type": "shopify:\/\/apps\/loox-product-reviews-photos\/blocks\/loox-rating\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-rating\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "settings": {
             "contentSize": 16,
             "pattern": "",
@@ -84,6 +84,12 @@
           "settings": {
           }
         },
+        "768f2b02-05c3-4323-a5c4-c0196ac7a139": {
+          "type": "usp",
+          "settings": {
+            "text": ""
+          }
+        },
         "9c515372-c414-47c9-a3c6-2ed1a8759508": {
           "type": "collapsible_tab",
           "settings": {
@@ -148,6 +154,7 @@
         "769489fc-034a-487d-bdb4-8ef1602e2b8b",
         "593e2916-7281-4f97-9ff3-870c35014a57",
         "description",
+        "768f2b02-05c3-4323-a5c4-c0196ac7a139",
         "9c515372-c414-47c9-a3c6-2ed1a8759508",
         "33633aec-7904-4b6b-a80c-5f5c15e0b419",
         "9197724a-8cc8-4a01-8285-6e551201eea2",
@@ -170,7 +177,7 @@
       "type": "apps",
       "blocks": {
         "065d6b7e-b112-4306-b472-7725dd2e337e": {
-          "type": "shopify:\/\/apps\/loox-product-reviews-photos\/blocks\/loox-dynamic-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "type": "shopify:\/\/apps\/loox-reviews\/blocks\/loox-dynamic-section\/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
           "settings": {
             "only_photos": false,
             "aggregated": false,

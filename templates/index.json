@@ -163,17 +163,6 @@
     },
     "16651557971e3a9759": {
       "type": "apps",
-      "blocks": {
-        "6fe47aa6-e2eb-46b9-af76-fc680b36ec52": {
-          "type": "shopify:\/\/apps\/judge-me-product-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "maxwidth": 1080
-          }
-        }
-      },
-      "block_order": [
-        "6fe47aa6-e2eb-46b9-af76-fc680b36ec52"
-      ],
       "settings": {
         "include_margins": true
       }
